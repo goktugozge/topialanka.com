@@ -19,7 +19,8 @@
         <a href="#our-story">Our story</a>
         <a href="#discover">Journeys</a>
         <a href="#teams">Teams</a>
-        <a href="#contact" class="nav-cta">hello@topialanka.com</a>
+        <a class="nav-villa" href="#topiavilla">TOPIAvilla</a>
+        <a href="#contact" class="nav-cta">info@topialanka.com</a>
       </nav>
     </header>
 
@@ -104,6 +105,29 @@
         </div>
       </section>
 
+      <section id="topiavilla" class="topiavilla section">
+        <div class="topiavilla-intro">
+          <p class="eyebrow">TOPIAvilla / Ahangama</p>
+        </div>
+        <article class="villa-room">
+          <figure class="villa-room-image"><img src="images/topiavilla-garden-room.jpg" alt="The Garden Room at TOPIAvilla" /></figure>
+          <div class="villa-room-copy">
+            <p class="eyebrow">01 / one-room stay</p>
+            <h3>The Garden Room</h3>
+            <p class="villa-bed">1 extra-large double bed</p>
+            <ul class="villa-detail-tags">
+              <li>35 m²</li>
+              <li>Garden view</li>
+              <li>Terrace</li>
+              <li>Tea/coffee maker</li>
+              <li>Private bathroom</li>
+              <li>Free Wi‑Fi</li>
+            </ul>
+            <button class="button villa-room-button" type="button" data-room-open>See the room <span>↘</span></button>
+          </div>
+        </article>
+      </section>
+
       <section id="contact" class="contact section">
         <p class="eyebrow">A simple hello is enough</p>
         <h2>What does your dream<br />Sri Lanka look like?</h2>
@@ -114,6 +138,73 @@
         </div>
       </section>
     </main>
+
+    <section class="room-modal" aria-hidden="true" aria-labelledby="room-modal-title">
+      <div class="room-backdrop" data-room-close></div>
+      <div class="room-dialog" role="dialog" aria-modal="true">
+        <button class="room-close" type="button" aria-label="Close room details" data-room-close>×</button>
+        <div class="room-modal-scroll">
+          <header class="room-modal-header">
+            <p class="eyebrow">TOPIAvilla / Ahangama</p>
+            <h2 id="room-modal-title">The Garden<br /><em>Room.</em></h2>
+            <p>Complimentary private parking is available for your stay.</p>
+          </header>
+
+          <section class="room-gallery" aria-label="The Garden Room gallery">
+            <div class="room-gallery-stage">
+              <figure class="room-gallery-slide is-active"><img src="images/topiavilla-gallery-01.jpg" alt="Inside The Garden Room" /></figure>
+              <figure class="room-gallery-slide"><img src="images/topiavilla-gallery-02.jpg" alt="A detail from TOPIAvilla" /></figure>
+              <figure class="room-gallery-slide"><img src="images/topiavilla-gallery-03.jpg" alt="The Garden Room interior" /></figure>
+              <figure class="room-gallery-slide"><img src="images/topiavilla-gallery-04.jpg" alt="A TOPIAvilla stay detail" /></figure>
+              <figure class="room-gallery-slide"><img src="images/topiavilla-gallery-05.jpg" alt="The Garden Room interior" /></figure>
+              <figure class="room-gallery-slide"><img src="images/topiavilla-gallery-06.jpg" alt="TOPIAvilla garden path" /></figure>
+              <figure class="room-gallery-slide"><img src="images/topiavilla-gallery-07.jpg" alt="TOPIAvilla exterior and garden" /></figure>
+              <figure class="room-gallery-slide"><img src="images/topiavilla-gallery-08.jpg" alt="TOPIAvilla shaded terrace" /></figure>
+              <figure class="room-gallery-slide"><img src="images/topiavilla-gallery-09.jpg" alt="TOPIAvilla garden setting" /></figure>
+              <figure class="room-gallery-slide"><img src="images/topiavilla-gallery-10.jpg" alt="TOPIAvilla garden and room exterior" /></figure>
+              <figure class="room-gallery-slide"><img src="images/topiavilla-gallery-11.jpg" alt="TOPIAvilla beneath the trees" /></figure>
+              <button class="room-gallery-arrow room-gallery-prev" type="button" aria-label="Previous photo" data-room-gallery-prev>←</button>
+              <button class="room-gallery-arrow room-gallery-next" type="button" aria-label="Next photo" data-room-gallery-next>→</button>
+              <p class="room-gallery-count" aria-live="polite"><span data-room-gallery-current>1</span> / 11</p>
+            </div>
+            <div class="room-gallery-thumbs" role="tablist" aria-label="Choose a photo">
+              <button class="is-active" type="button" role="tab" aria-selected="true" aria-label="Show photo 1" data-room-gallery-slide="0"><img src="images/topiavilla-gallery-01.jpg" alt="" /></button>
+              <button type="button" role="tab" aria-selected="false" aria-label="Show photo 2" data-room-gallery-slide="1"><img src="images/topiavilla-gallery-02.jpg" alt="" /></button>
+              <button type="button" role="tab" aria-selected="false" aria-label="Show photo 3" data-room-gallery-slide="2"><img src="images/topiavilla-gallery-03.jpg" alt="" /></button>
+              <button type="button" role="tab" aria-selected="false" aria-label="Show photo 4" data-room-gallery-slide="3"><img src="images/topiavilla-gallery-04.jpg" alt="" /></button>
+              <button type="button" role="tab" aria-selected="false" aria-label="Show photo 5" data-room-gallery-slide="4"><img src="images/topiavilla-gallery-05.jpg" alt="" /></button>
+              <button type="button" role="tab" aria-selected="false" aria-label="Show photo 6" data-room-gallery-slide="5"><img src="images/topiavilla-gallery-06.jpg" alt="" /></button>
+              <button type="button" role="tab" aria-selected="false" aria-label="Show photo 7" data-room-gallery-slide="6"><img src="images/topiavilla-gallery-07.jpg" alt="" /></button>
+              <button type="button" role="tab" aria-selected="false" aria-label="Show photo 8" data-room-gallery-slide="7"><img src="images/topiavilla-gallery-08.jpg" alt="" /></button>
+              <button type="button" role="tab" aria-selected="false" aria-label="Show photo 9" data-room-gallery-slide="8"><img src="images/topiavilla-gallery-09.jpg" alt="" /></button>
+              <button type="button" role="tab" aria-selected="false" aria-label="Show photo 10" data-room-gallery-slide="9"><img src="images/topiavilla-gallery-10.jpg" alt="" /></button>
+              <button type="button" role="tab" aria-selected="false" aria-label="Show photo 11" data-room-gallery-slide="10"><img src="images/topiavilla-gallery-11.jpg" alt="" /></button>
+            </div>
+          </section>
+          </div>
+
+          <section class="room-details-bottom" aria-labelledby="room-details-title">
+            <div>
+              <p class="eyebrow">The essentials</p>
+              <p class="room-details-intro">TOPIA Villa offers a terrace, complimentary Wi-Fi and garden views in Ahangama. Just 700 m from Kabalana Beach, the property also features a garden and free private parking. Towels and bed linen are provided, and Koggala Airport is 6 km away.</p>
+              <h3 id="room-details-title">Made for<br /><em>unwinding.</em></h3>
+            </div>
+            <ul>
+              <li><span>Room</span><strong>35 m²</strong></li>
+              <li><span>Bed</span><strong>1 extra-large double bed</strong></li>
+              <li><span>View</span><strong>Garden view &amp; terrace</strong></li>
+              <li><span>Comfort</span><strong>Private bathroom, tea/coffee maker, towels &amp; bed linen, free private parking</strong></li>
+              <li><span>Connection</span><strong>Complimentary Wi-Fi</strong></li>
+              <li><span>Breakfast</span><strong>Available on site</strong></li>
+              <li><span>Beach</span><strong>Kabalana Beach · 700 m</strong></li>
+              <li><span>Airport</span><strong>Koggala Airport · 6 km</strong></li>
+            </ul>
+          </section>
+
+          <div class="room-modal-action"><a class="button room-book-button" href="https://wa.me/905326705719" target="_blank" rel="noreferrer">Ask us on WhatsApp <span>↗</span></a></div>
+        </div>
+      </div>
+    </section>
 
     <section class="booking-modal" aria-hidden="true" aria-labelledby="booking-title">
       <div class="booking-backdrop" data-booking-close></div>

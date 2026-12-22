@@ -16,6 +16,13 @@ const bookingError = document.querySelector('.booking-error');
 const bookingToast = document.querySelector('.booking-toast');
 const bookingOpeners = document.querySelectorAll('[data-booking-open]');
 const bookingClosers = document.querySelectorAll('[data-booking-close]');
+const roomModal = document.querySelector('.room-modal');
+const roomOpeners = document.querySelectorAll('[data-room-open]');
+const roomClosers = document.querySelectorAll('[data-room-close]');
+const roomGallerySlides = document.querySelectorAll('.room-gallery-slide');
+const roomGalleryThumbs = document.querySelectorAll('[data-room-gallery-slide]');
+const roomGalleryCurrent = document.querySelector('[data-room-gallery-current]');
+let roomGalleryIndex = 0;
 
 const setBookingModal = (open) => {
   bookingModal?.classList.toggle('is-open', open);
@@ -24,10 +31,40 @@ const setBookingModal = (open) => {
   if (open) bookingModal?.querySelector('input')?.focus();
 };
 
-bookingOpeners.forEach((button) => button.addEventListener('click', () => setBookingModal(true)));
+const setRoomModal = (open) => {
+  roomModal?.classList.toggle('is-open', open);
+  roomModal?.setAttribute('aria-hidden', String(!open));
+  document.body.classList.toggle('room-open', open);
+  if (open) roomModal?.querySelector('.room-close')?.focus();
+};
+
+const setRoomGallery = (index) => {
+  if (!roomGallerySlides.length) return;
+  roomGalleryIndex = (index + roomGallerySlides.length) % roomGallerySlides.length;
+  roomGallerySlides.forEach((slide, slideIndex) => slide.classList.toggle('is-active', slideIndex === roomGalleryIndex));
+  roomGalleryThumbs.forEach((thumb, thumbIndex) => {
+    const isActive = thumbIndex === roomGalleryIndex;
+    thumb.classList.toggle('is-active', isActive);
+    thumb.setAttribute('aria-selected', String(isActive));
+  });
+  if (roomGalleryCurrent) roomGalleryCurrent.textContent = String(roomGalleryIndex + 1);
+};
+
+bookingOpeners.forEach((button) => button.addEventListener('click', () => {
+  setRoomModal(false);
+  setBookingModal(true);
+}));
 bookingClosers.forEach((button) => button.addEventListener('click', () => setBookingModal(false)));
+roomOpeners.forEach((button) => button.addEventListener('click', () => setRoomModal(true)));
+roomClosers.forEach((button) => button.addEventListener('click', () => setRoomModal(false)));
+roomGalleryThumbs.forEach((button) => button.addEventListener('click', () => setRoomGallery(Number(button.dataset.roomGallerySlide))));
+document.querySelector('[data-room-gallery-prev]')?.addEventListener('click', () => setRoomGallery(roomGalleryIndex - 1));
+document.querySelector('[data-room-gallery-next]')?.addEventListener('click', () => setRoomGallery(roomGalleryIndex + 1));
 document.addEventListener('keydown', (event) => {
-  if (event.key === 'Escape') setBookingModal(false);
+  if (event.key === 'Escape') {
+    setBookingModal(false);
+    setRoomModal(false);
+  }
 });
 
 bookingForm?.addEventListener('submit', async (event) => {
