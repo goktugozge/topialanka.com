@@ -40,4 +40,6 @@
 
 .room-details-intro{max-width:32rem;margin:0 0 1.5rem;font-size:.92rem;line-height:1.58;color:#425a53}
 
+:root{--orange:#ec5930}.card-orange{background:var(--orange)}
+
 .room-modal-action{padding-right:clamp(1.25rem,3vw,3rem);padding-bottom:clamp(3rem,6vw,6rem);padding-left:clamp(1.25rem,3vw,3rem)}.room-gallery-thumbs button,.room-gallery-thumbs button.is-active,.room-gallery-thumbs button:hover{border:0}.room-gallery-thumbs button.is-active{opacity:1;transform:translateY(-3px)}.room-gallery-thumbs button:focus-visible{outline:2px solid var(--orange);outline-offset:2px}.room-gallery-thumbs{grid-template-columns:repeat(6,minmax(0,1fr))}@media(max-width:760px){.room-gallery-thumbs{grid-template-columns:repeat(4,minmax(0,1fr))}}
